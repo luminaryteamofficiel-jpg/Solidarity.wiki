@@ -1,0 +1,1 @@
+https://github.com/luminaryteamofficiel-jpg/Solidarity.wiki.git
